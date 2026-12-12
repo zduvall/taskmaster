@@ -6,6 +6,7 @@
     <title>Scavenger Hunt</title>
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/layout.js" defer data-root=".."></script>
+    <script src="../js/answer-check.js"></script>
   </head>
   <body data-title="Second Task">
     <div id="app"></div>
@@ -16,32 +17,13 @@
       <p>Jenna's friends gathered round to duel and entertain</p>
       <p>How blessed they were to be near Miss Groesbeck</p>
       <p>For soon she'd be off. To which city would she trek?</p>
-      <input type="text" placeholder="Enter the city" />
-      <button type="button">Submit</button>
+      <input id="answer-input" type="text" placeholder="Enter the city" />
+      <button id="submit" type="button">Submit</button>
       <p class="error" id="try-again" hidden>Try again</p>
     </template>
 
     <script>
-      document.addEventListener('DOMContentLoaded', () => {
-        const input = document.querySelector('#app input');
-        const button = document.querySelector('#app button');
-        const tryAgain = document.querySelector('#try-again');
-
-        const checkAnswer = () => {
-          if (input.value.trim() === 'San Diego') {
-            window.location.href = 'cl31q91.html';
-          } else {
-            tryAgain.hidden = false;
-          }
-        };
-
-        button.addEventListener('click', checkAnswer);
-        input.addEventListener('keydown', (event) => {
-          if (event.key === 'Enter') {
-            checkAnswer();
-          }
-        });
-      });
+      setupAnswerCheck('San Diego', 'cl31q91.html');
     </script>
   </body>
 </html>

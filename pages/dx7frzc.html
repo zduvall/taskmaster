@@ -6,6 +6,7 @@
     <title>Scavenger Hunt</title>
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/layout.js" defer data-root=".."></script>
+    <script src="../js/answer-check.js"></script>
   </head>
   <body data-title="Fourth Task">
     <div id="app"></div>
@@ -14,6 +15,14 @@
     <template id="page-content">
       <p>Welcome to the fourth task!</p>
       <p>Look around and see what you can discover.</p>
+      <input id="answer-input" type="text" placeholder="Enter your answer" />
+      <button id="submit" type="button">Submit</button>
+      <p class="error" id="try-again" hidden>Try again</p>
     </template>
+
+    <script>
+      // TODO: Replace 'TODO' with the right answer for this task.
+      setupAnswerCheck('TODO', 'e15hs8p.html');
+    </script>
   </body>
 </html>
