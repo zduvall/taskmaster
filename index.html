@@ -6,18 +6,19 @@
     <meta name="description" content="Scavenger hunt" />
     <title>Taskmaster 2026</title>
     <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/layout.js" defer data-root="."></script>
     <script src="js/router.js" defer></script>
   </head>
-  <body>
-    <main class="container">
-      <section class="panel" aria-live="polite">
-        <h1>Taskmaster 2026</h1>
-        <p id="status">Finding your destination…</p>
-        <a href="?slug=a3s6dzv">A</a>
-        <a href="?slug=b6bhklj">B</a>
-        <a href="?slug=cl31q91">C</a>
-        <a href="?slug=dx7frzc">D</a>
-      </section>
-    </main>
+  <body data-title="Home">
+    <div id="app"></div>
+
+    <!-- This page's unique content -->
+    <template id="page-content">
+      <p id="status" aria-live="polite">Finding your destination…</p>
+      <a href="?slug=a3s6dzv">A</a>
+      <a href="?slug=b6bhklj">B</a>
+      <a href="?slug=cl31q91">C</a>
+      <a href="?slug=dx7frzc">D</a>
+    </template>
   </body>
 </html>
