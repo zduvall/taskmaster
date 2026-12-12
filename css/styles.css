@@ -66,3 +66,39 @@ sub {
   color: #5f6368;
   font-size: 0.75rem;
 }
+
+input {
+  font: inherit;
+  padding: 7px 14px;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  color: #202124;
+  background: #fff;
+}
+
+input:focus {
+  outline: 2px solid #202124;
+  outline-offset: 1px;
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 7px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #202124;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3c4043;
+}
+
+.error {
+  color: #c5221f;
+  font-size: 0.9rem;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
