@@ -102,3 +102,9 @@ button:hover {
   margin-top: 12px;
   margin-bottom: 0;
 }
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
