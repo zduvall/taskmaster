@@ -12,7 +12,7 @@
   const template = document.createElement('template');
   template.innerHTML = `
     <header class="site-header">
-      <a class="site-title">Taskmaster 2026</a>
+      <p class="site-title">Taskmaster 2026</p>
     </header>
 
     <main class="container">
