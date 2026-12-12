@@ -55,3 +55,8 @@ h1 {
 p {
   line-height: 1.6;
 }
+
+sub {
+  color: #5f6368;
+  font-size: 0.75rem;
+}
