@@ -17,8 +17,26 @@ body {
   padding: 24px;
 }
 
+#app,
 .container {
   width: min(100%, 640px);
+}
+
+.site-header {
+  margin-bottom: 16px;
+  padding: 0 4px;
+}
+
+.site-title {
+  color: #5f6368;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.site-title:hover {
+  color: #202124;
 }
 
 .panel {
