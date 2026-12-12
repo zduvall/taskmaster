@@ -56,6 +56,12 @@ p {
   line-height: 1.6;
 }
 
+em {
+  /* bold italics */
+  font-weight: 600;
+  font-style: italic;
+}
+
 sub {
   color: #5f6368;
   font-size: 0.75rem;
