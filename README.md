@@ -1,4 +1,4 @@
-# Scavenger Hunt
+# Taskmaster 2026
 
 A small static site built with HTML, CSS, and JavaScript for GitHub Pages.
 
