@@ -1,5 +1,6 @@
 // Set of valid scavenger hunt destinations.
-const routes = new Set(['a3s6dzv', 'b6bhklj', 'cl31q91', 'dx7frzc', 'e15hs8p']);
+const pagesInOrder = ['a3s6dzv', 'b6bhklj', 'cl31q91', 'dx7frzc', 'e15hs8p'];
+const routes = new Set(pagesInOrder);
 
 const params = new URLSearchParams(window.location.search);
 const slug = (params.get('slug') || '').trim().toLowerCase();
