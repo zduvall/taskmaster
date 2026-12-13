@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/layout.js" defer data-root=".."></script>
     <script src="../js/router.js" defer></script>
+    <script src="../js/reveal.js"></script>
   </head>
   <body data-title="First Task">
     <div id="app"></div>
@@ -17,7 +18,36 @@
       <p>With <em>national</em> security in mind.</p>
       <p>In order to move forward</p>
       <p>Find his likeness and look <em>behind</em></p>
+      <div class="reveal-actions">
+        <sub>
+          <button
+            id="reveal"
+            class="reveal-link"
+            type="button"
+            aria-expanded="false"
+            aria-controls="reveal-images"
+          >
+            Click to reveal
+          </button>
+          the clue Jenna had to find in their house
+        </sub>
+      </div>
+      <div id="reveal-images" class="reveal-images" hidden>
+        <p>
+          Behind Nicolas Cage's photo, a QR code was hidden linking to the
+          <a href="b6bhklj.html">Next Task</a>
+        </p>
+        <img src="../assets/nick.png" alt="Nicolas Cage photo" />
+        <img
+          src="../assets/QR-behind-nick.png"
+          alt="QR code behind Nicolas Cage photo"
+        />
+      </div>
     </template>
+
+    <script>
+      setupReveal();
+    </script>
   </body>
 </html>
 <!-- 

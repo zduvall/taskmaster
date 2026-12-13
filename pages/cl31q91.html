@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="../css/styles.css" />
     <script src="../js/layout.js" defer data-root=".."></script>
     <script src="../js/router.js" defer></script>
+    <script src="../js/reveal.js"></script>
   </head>
   <body data-title="Third Task">
     <div id="app"></div>
@@ -18,6 +19,32 @@
       <p>Find Him on a <em>shoe</em>, then you may</p>
       <p><em>Underneath</em> discover how to ease in...</p>
       <sub>...ease in to the next task ;)</sub>
+      <div class="reveal-actions">
+        <sub>
+          <button
+            id="reveal"
+            class="reveal-link"
+            type="button"
+            aria-expanded="false"
+            aria-controls="reveal-images"
+          >
+            Click to reveal
+          </button>
+          the clue Jenna had to find in their house
+        </sub>
+      </div>
+      <div id="reveal-images" class="reveal-images" hidden>
+        <p>
+          Underneath the shoes, a QR code was hidden linking to the
+          <a href="dx7frzc.html">Next Task</a>
+        </p>
+        <img src="../assets/shoes.jpg" alt="Shoes photo" />
+        <img src="../assets/QR-under-shoes.png" alt="QR code under shoes" />
+      </div>
     </template>
+
+    <script>
+      setupReveal();
+    </script>
   </body>
 </html>
