@@ -128,7 +128,7 @@ img {
   margin-top: 16px;
 }
 
-.reveal-images:not([hidden]) {
+.reveal-content:not([hidden]) {
   display: flex;
   flex-direction: column;
   align-items: center;

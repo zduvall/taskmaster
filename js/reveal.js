@@ -1,17 +1,17 @@
 /**
- * Wires up a #reveal button to show the #reveal-images container.
+ * Wires up a #reveal button to show the #reveal-content container.
  */
 function setupReveal() {
   const init = () => {
     const button = document.querySelector('#reveal');
-    const images = document.querySelector('#reveal-images');
+    const content = document.querySelector('#reveal-content');
 
-    if (!button || !images) {
+    if (!button || !content) {
       return;
     }
 
     button.addEventListener('click', () => {
-      images.hidden = false;
+      content.hidden = false;
       button.setAttribute('aria-expanded', 'true');
     });
   };

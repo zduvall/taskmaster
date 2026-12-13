@@ -8,6 +8,7 @@
     <script src="../js/layout.js" defer data-root=".."></script>
     <script src="../js/router.js" defer></script>
     <script src="../js/answer-check.js"></script>
+    <script src="../js/reveal.js"></script>
   </head>
   <body data-title="Second Task">
     <div id="app"></div>
@@ -21,10 +22,29 @@
       <input id="answer-input" type="text" placeholder="Enter the city" />
       <button id="submit" type="button">Submit</button>
       <p class="error" id="try-again" hidden>Try again</p>
+
+      <div class="reveal-actions">
+        <sub>
+          <button
+            id="reveal"
+            class="reveal-link"
+            type="button"
+            aria-expanded="false"
+            aria-controls="reveal-content"
+          >
+            Click to reveal
+          </button>
+          the answer if you don't know.
+        </sub>
+      </div>
+      <div id="reveal-content" class="reveal-content" hidden>
+        <p>She's going home to "San Diego"</p>
+      </div>
     </template>
 
     <script>
       setupAnswerCheck('San Diego', 'cl31q91.html');
+      setupReveal();
     </script>
   </body>
 </html>
