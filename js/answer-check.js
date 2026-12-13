@@ -14,7 +14,7 @@ function setupAnswerCheck(rightAnswer, redirect) {
     }
 
     const checkAnswer = () => {
-      if (input.value.trim() === rightAnswer) {
+      if (input.value.toLowerCase().includes(rightAnswer.toLowerCase())) {
         window.location.href = redirect;
       } else {
         tryAgain.hidden = false;
